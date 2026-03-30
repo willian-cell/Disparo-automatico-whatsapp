@@ -1,0 +1,20 @@
+[
+  {
+    "id": 0,
+    "nome": "Principal",
+    "porta": 3000,
+    "db_path": "sistema_envio.db",
+    "session_dir": ".wwebjs_auth",
+    "log_path": "wa-server.log",
+    "numero": "556186221356"
+  },
+  {
+    "id": 1,
+    "nome": "Thiagão",
+    "porta": 3001,
+    "db_path": "instance_1/sistema_envio.db",
+    "session_dir": "instance_1/.wwebjs_auth",
+    "log_path": "instance_1/wa-server.log",
+    "numero": null
+  }
+]

@@ -1,0 +1,29 @@
+2026/03/28-15:02:34.789 516c Reusing MANIFEST C:\Users\jejco\Desktop\ronda_virtual\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/28-15:02:34.863 516c Recovering log #457
+2026/03/28-15:02:34.953 516c Reusing old log C:\Users\jejco\Desktop\ronda_virtual\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000457.log 
+2026/03/28-15:02:46.412 26d8 Level-0 table #470: started
+2026/03/28-15:02:46.512 26d8 Level-0 table #470: 1473637 bytes OK
+2026/03/28-15:02:46.516 26d8 Delete type=0 #457
+2026/03/28-15:02:46.749 516c Compacting 1@1 + 9@2 files
+2026/03/28-15:02:46.932 516c Generated table #471@1: 34925 keys, 2164298 bytes
+2026/03/28-15:02:47.173 516c Generated table #472@1: 95199 keys, 2244965 bytes
+2026/03/28-15:02:47.386 516c Generated table #473@1: 84452 keys, 2233397 bytes
+2026/03/28-15:02:47.589 516c Generated table #474@1: 79877 keys, 2248657 bytes
+2026/03/28-15:02:47.706 516c Generated table #475@1: 19796 keys, 2169851 bytes
+2026/03/28-15:02:47.793 516c Generated table #476@1: 2385 keys, 2149072 bytes
+2026/03/28-15:02:47.856 516c Generated table #477@1: 2581 keys, 2151529 bytes
+2026/03/28-15:02:48.006 516c Generated table #478@1: 21132 keys, 2219392 bytes
+2026/03/28-15:02:48.137 516c Generated table #479@1: 27781 keys, 2220902 bytes
+2026/03/28-15:02:48.146 516c Generated table #480@1: 1391 keys, 86186 bytes
+2026/03/28-15:02:48.146 516c Compacted 1@1 + 9@2 files => 19888249 bytes
+2026/03/28-15:02:48.147 516c compacted to: files[ 0 0 10 0 0 0 0 ]
+2026/03/28-15:02:48.148 516c Delete type=2 #459
+2026/03/28-15:02:48.148 516c Delete type=2 #460
+2026/03/28-15:02:48.148 516c Delete type=2 #461
+2026/03/28-15:02:48.148 516c Delete type=2 #462
+2026/03/28-15:02:48.148 516c Delete type=2 #463
+2026/03/28-15:02:48.148 516c Delete type=2 #464
+2026/03/28-15:02:48.148 516c Delete type=2 #465
+2026/03/28-15:02:48.149 516c Delete type=2 #466
+2026/03/28-15:02:48.149 516c Delete type=2 #467
+2026/03/28-15:02:48.149 516c Delete type=2 #470

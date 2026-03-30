@@ -1,0 +1,21 @@
+2026/03/28-15:31:03.387 4240 Reusing MANIFEST C:\Users\jejco\Desktop\ronda_virtual\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/28-15:31:03.412 4240 Recovering log #16
+2026/03/28-15:31:03.417 4240 Reusing old log C:\Users\jejco\Desktop\ronda_virtual\.wwebjs_auth\session\Default\Local Storage\leveldb/000016.log 
+2026/03/28-16:41:13.839 502c Level-0 table #20: started
+2026/03/28-16:41:13.848 502c Level-0 table #20: 13005 bytes OK
+2026/03/28-16:41:13.851 502c Delete type=0 #16
+2026/03/29-11:11:20.229 502c Level-0 table #22: started
+2026/03/29-11:11:20.236 502c Level-0 table #22: 12809 bytes OK
+2026/03/29-11:11:20.239 502c Delete type=0 #19
+2026/03/29-11:11:20.240 502c Compacting 4@0 + 1@1 files
+2026/03/29-11:11:20.247 502c Generated table #23@0: 93 keys, 7320 bytes
+2026/03/29-11:11:20.247 502c Compacted 4@0 + 1@1 files => 7320 bytes
+2026/03/29-11:11:20.248 502c compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/03/29-11:11:20.250 502c Delete type=2 #12
+2026/03/29-11:11:20.250 502c Delete type=2 #15
+2026/03/29-11:11:20.250 502c Delete type=2 #17
+2026/03/29-11:11:20.250 502c Delete type=2 #20
+2026/03/29-11:11:20.250 502c Delete type=2 #22
+2026/03/30-08:13:10.113 502c Level-0 table #25: started
+2026/03/30-08:13:10.124 502c Level-0 table #25: 12230 bytes OK
+2026/03/30-08:13:10.129 502c Delete type=0 #21
